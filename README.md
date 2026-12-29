@@ -1,2 +1,2 @@
-# Jarvis-
+# Jarvi-
 Application ai Jarvis
